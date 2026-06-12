@@ -1,0 +1,131 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu de Navegação */
+header {
+    background-color: #2e5a44;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #a3e2a4;
+}
+
+/* Seção Principal (Hero) */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 70vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1200') no-repeat center center/cover;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+#btn-saiba-mais {
+    background-color: #8ebd41;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#btn-saiba-mais:hover {
+    background-color: #729a32;
+}
+
+/* Seção de Pilares */
+.pilares-container {
+    padding: 60px 10%;
+    text-align: center;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.pilares-container h2 {
+    font-size: 32px;
+    color: #2e5a44;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    flex: 1;
+    min-width: 250px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-top: 5px solid #2e5a44;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #2e5a44;
+}
+
+/* Classe utilitária para o JavaScript */
+.hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1e3a2b;
+    color: #a3e2a4;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
